@@ -1,0 +1,122 @@
+spring:
+  application:
+    name: fintech
+    developed-by: New Fintech
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+  boot:
+    admin:
+      client:
+        enabled: false
+  datasource:
+    url: jdbc:postgresql://83.217.214.195:4999/content
+    username: superadmin
+    password: sYC99t828F
+  thymeleaf:
+    cache: false
+    mode: HTML
+    encoding: UTF-8
+    prefix: classpath:/templates/
+    suffix: '.html'
+
+springdoc:
+  open-api:
+    info:
+      title: New Fintech Api
+      description:
+      terms-of-service: https://newfin.tech/consulting
+      contact:
+        name: Щербаков Александр
+        url: https://newfin.tech/
+        email: info@newfin.tech
+    servers:
+      - url: https://newftch.ru
+
+platform:
+  database:
+    jdbc:
+      store-json-base-packages: "ru.newfintecth.fintech.database"
+
+server:
+  servlet:
+    context-path: /api
+    session:
+      cookie:
+        same-site: none
+        secure: true
+        http-only: false
+
+application:
+  referer: https://bankoil.ru/
+#  leads: https://finans1.ru/click
+  leads: https://bankoil.ru/offer-click
+
+leadgid:
+  integration:
+    http:
+      service-id: leadgid
+      url: https://api.leadgid.com/
+      timeout:
+        connection: 20s
+        read: 60s
+      retry:
+        enabled: true
+        methods: GET
+      endpoints:
+        - key: TODO
+          method: TODO
+          uri: TODO
+          description: TODO
+      headers:
+        - name: X-ACCOUNT-TOKEN
+          value: eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzUxMiJ9.eyJpYXQiOjE3NzYyMjExODQuMDk2NzE0LCJpc3MiOiJhdXRoLmxlYWRnaWQiLCJleHAiOjMwMzg1MjUxODQuMDk2NzE0LCJ0b2tlbl9pZCI6MjMzMDMwMCwidXNlcl9pZCI6MTIxMTYwLCJ1c2VyX2VtYWlsIjoiYXJ0dXJtaXJvdjc3N0BnbWFpbC5jb20iLCJhY2NvdW50X3R5cGUiOiJhZmZpbGlhdGUiLCJhY2NvdW50X2lkIjoxNDU2OTUsImZpcnN0X25hbWUiOiLQkNGA0YLRg9GAIiwibGFzdF9uYW1lIjoi0JzQuNGA0L7QsiJ9.E08YJctPYpPM43vYHW_4N14fMWRMPQ_nGjQyeDsY75O5ClSf5j3bxwXJLajYl-QNYbG9D2IlK6O6ARWm5weIONFDjXIdwqzTDyu93RTfU_F6hgJHdidaR19iZpGdkAOBCN9sYkLZYbbDEpE8_HAqOGeL6vqdkQPccXDsJzgQZhamZgVU_WvMKURyDx_sEboGPG7v3LjccZO26TBLhTKYKRePoz0xLLxW0Kx8QpMcl22MWL0OUwyHRuMbH1aw_s5Q1nSk6vB6h0K8WCiWIFuBxZqEnB_DIq8G8NNUG3TyDuEEQQFph-mIz4V4ADdeyU8EhbSKgaV2Ow04X1Zrmov6TA
+
+
+telegram:
+  bot:
+    token: 8856822861:AAF6Y6NPkWsFUVS0KT02SWgGcC3Ucu4SeGU
+#    token: 8436781515:AAFMeSRHP0WUm2-aJGQY01Nt71StgELDKSY
+    username: FinanceHelpAIBot
+
+
+
+render:
+  integration:
+    http:
+      service-id: render
+      url: https://backend-jdxt.onrender.com/api/v3/api-docs
+      timeout:
+        connection: 20s
+        read: 60s
+      retry:
+        enabled: true
+        methods: GET
+      endpoints:
+        - key: TODO
+          method: TODO
+          uri: TODO
+          description: TODO
+
+fintech:
+  integration:
+    http:
+      service-id: fintech
+      url: https://newftch.ru
+      timeout:
+        connection: 20s
+        read: 60s
+      retry:
+        enabled: true
+        methods: GET
+      endpoints:
+        - key: TODO
+          method: TODO
+          uri: TODO
+          description: TODO
+      headers:
+        - name: x-api-key
+          value: 55298707-117c-44a5-8434-162fb9d2e4c5
+
+

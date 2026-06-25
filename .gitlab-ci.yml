@@ -1,0 +1,9 @@
+---
+include:
+  - project: 'nft1871615/devops/gitlab-pipes'
+    ref: main
+    file: '/entrypoints/docker-flow.yml'
+
+build:
+  variables:
+    BUILD_WITH_NEXUS_CREDENTIALS: "true"
